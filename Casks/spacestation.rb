@@ -1,6 +1,6 @@
 cask "spacestation" do
-  version "1.0.5"
-  sha256 "7c4656214953ae8fb2913ba3c1f7c1bf053a5e6def47c303233cd6db2eaeb12a"
+  version "1.0.6"
+  sha256 "f226a3a4c663a093271e3b6d25c98bb71d5988fcc52b33ce2751298f4df1debc"
 
   url "https://github.com/gregorycarter/SpaceStation/releases/download/v#{version}/SpaceStation-#{version}.dmg"
   name "SpaceStation"
